@@ -1,0 +1,25 @@
+# Python cache and local environments
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+
+# Editor and notebook metadata
+.idea/
+.ipynb_checkpoints/
+
+# Build and packaging output
+output/
+dist/
+build/
+
+# Generated data files
+*.log
+*.tmp
+*.bak
+*.net
+*.xlsx
+
+# Keep checked-in regression fixtures
+!test/*.net
+!test/*.xlsx

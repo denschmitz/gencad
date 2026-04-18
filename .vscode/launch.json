@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: gencad sample file",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}\\gencad.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "args": [
+        "${workspaceFolder}\\test\\3258998.cad"
+      ],
+      "justMyCode": true
+    }
+  ]
+}
